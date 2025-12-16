@@ -1,0 +1,1 @@
+# bolw_product_page-vertical
